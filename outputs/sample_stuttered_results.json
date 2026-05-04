@@ -1,0 +1,119 @@
+{
+  "file": "audio_samples/sample_stuttered.wav",
+  "sample_rate": 16000,
+  "pauses": {
+    "total_audio_duration": 7.1,
+    "pause_count": 1,
+    "total_pause_duration": 0.18,
+    "speech_ratio": 0.975,
+    "pauses": [
+      {
+        "start": 3.8,
+        "end": 3.98,
+        "duration": 0.18
+      }
+    ]
+  },
+  "repetitions": {
+    "total_repetitions": 12,
+    "segments": [
+      {
+        "start": 0.06,
+        "end": 0.48,
+        "duration": 0.42,
+        "repeat_count": 7,
+        "level": "syllable",
+        "similarity": 0.9918
+      },
+      {
+        "start": 0.525,
+        "end": 1.05,
+        "duration": 0.525,
+        "repeat_count": 3,
+        "level": "word",
+        "similarity": 0.9738
+      },
+      {
+        "start": 1.05,
+        "end": 1.575,
+        "duration": 0.525,
+        "repeat_count": 3,
+        "level": "word",
+        "similarity": 0.9506
+      },
+      {
+        "start": 1.75,
+        "end": 2.275,
+        "duration": 0.525,
+        "repeat_count": 3,
+        "level": "word",
+        "similarity": 0.9411
+      },
+      {
+        "start": 2.275,
+        "end": 2.8,
+        "duration": 0.525,
+        "repeat_count": 3,
+        "level": "word",
+        "similarity": 0.9749
+      },
+      {
+        "start": 2.82,
+        "end": 3.06,
+        "duration": 0.24,
+        "repeat_count": 4,
+        "level": "syllable",
+        "similarity": 0.9665
+      },
+      {
+        "start": 3.12,
+        "end": 3.48,
+        "duration": 0.36,
+        "repeat_count": 6,
+        "level": "syllable",
+        "similarity": 0.9963
+      },
+      {
+        "start": 3.5,
+        "end": 4.2,
+        "duration": 0.7,
+        "repeat_count": 4,
+        "level": "word",
+        "similarity": 0.9505
+      },
+      {
+        "start": 4.2,
+        "end": 4.9,
+        "duration": 0.7,
+        "repeat_count": 4,
+        "level": "word",
+        "similarity": 0.9995
+      },
+      {
+        "start": 4.98,
+        "end": 5.28,
+        "duration": 0.3,
+        "repeat_count": 5,
+        "level": "syllable",
+        "similarity": 0.9612
+      },
+      {
+        "start": 5.425,
+        "end": 6.125,
+        "duration": 0.7,
+        "repeat_count": 4,
+        "level": "word",
+        "similarity": 0.9661
+      },
+      {
+        "start": 6.3,
+        "end": 6.825,
+        "duration": 0.525,
+        "repeat_count": 3,
+        "level": "word",
+        "similarity": 0.9622
+      }
+    ]
+  },
+  "processing_time_sec": 2.822
+}

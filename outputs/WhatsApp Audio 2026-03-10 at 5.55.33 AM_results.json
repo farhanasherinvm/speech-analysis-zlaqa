@@ -1,0 +1,232 @@
+{
+  "file": "C:\\My Web Sites\\Zlaqa\\speech_analysis_zlaqa\\speech_analysis\\audio_samples\\WhatsApp Audio 2026-03-10 at 5.55.33 AM.ogg",
+  "sample_rate": 16000,
+  "pauses": {
+    "total_audio_duration": 120.278,
+    "pause_count": 38,
+    "total_pause_duration": 13.35,
+    "speech_ratio": 0.889,
+    "pauses": [
+      {
+        "start": 0.0,
+        "end": 0.26,
+        "duration": 0.26
+      },
+      {
+        "start": 0.38,
+        "end": 0.55,
+        "duration": 0.17
+      },
+      {
+        "start": 4.4,
+        "end": 5.13,
+        "duration": 0.73
+      },
+      {
+        "start": 6.32,
+        "end": 7.12,
+        "duration": 0.8
+      },
+      {
+        "start": 9.23,
+        "end": 9.55,
+        "duration": 0.32
+      },
+      {
+        "start": 10.63,
+        "end": 10.94,
+        "duration": 0.31
+      },
+      {
+        "start": 11.57,
+        "end": 11.83,
+        "duration": 0.26
+      },
+      {
+        "start": 13.08,
+        "end": 13.46,
+        "duration": 0.38
+      },
+      {
+        "start": 14.06,
+        "end": 14.78,
+        "duration": 0.72
+      },
+      {
+        "start": 20.76,
+        "end": 21.57,
+        "duration": 0.81
+      },
+      {
+        "start": 21.95,
+        "end": 22.11,
+        "duration": 0.16
+      },
+      {
+        "start": 22.29,
+        "end": 22.46,
+        "duration": 0.17
+      },
+      {
+        "start": 28.22,
+        "end": 28.41,
+        "duration": 0.19
+      },
+      {
+        "start": 29.94,
+        "end": 30.13,
+        "duration": 0.19
+      },
+      {
+        "start": 30.68,
+        "end": 31.57,
+        "duration": 0.89
+      },
+      {
+        "start": 36.35,
+        "end": 36.63,
+        "duration": 0.28
+      },
+      {
+        "start": 44.13,
+        "end": 44.33,
+        "duration": 0.2
+      },
+      {
+        "start": 45.66,
+        "end": 45.82,
+        "duration": 0.16
+      },
+      {
+        "start": 52.0,
+        "end": 52.97,
+        "duration": 0.97
+      },
+      {
+        "start": 66.62,
+        "end": 66.77,
+        "duration": 0.15
+      },
+      {
+        "start": 74.39,
+        "end": 74.86,
+        "duration": 0.47
+      },
+      {
+        "start": 81.79,
+        "end": 81.95,
+        "duration": 0.16
+      },
+      {
+        "start": 82.68,
+        "end": 82.91,
+        "duration": 0.23
+      },
+      {
+        "start": 87.07,
+        "end": 87.36,
+        "duration": 0.29
+      },
+      {
+        "start": 88.89,
+        "end": 89.16,
+        "duration": 0.27
+      },
+      {
+        "start": 89.32,
+        "end": 89.54,
+        "duration": 0.22
+      },
+      {
+        "start": 92.24,
+        "end": 92.4,
+        "duration": 0.16
+      },
+      {
+        "start": 92.9,
+        "end": 93.13,
+        "duration": 0.23
+      },
+      {
+        "start": 94.21,
+        "end": 94.5,
+        "duration": 0.29
+      },
+      {
+        "start": 94.99,
+        "end": 95.17,
+        "duration": 0.18
+      },
+      {
+        "start": 97.06,
+        "end": 97.3,
+        "duration": 0.24
+      },
+      {
+        "start": 99.39,
+        "end": 99.55,
+        "duration": 0.16
+      },
+      {
+        "start": 103.58,
+        "end": 103.82,
+        "duration": 0.24
+      },
+      {
+        "start": 110.64,
+        "end": 110.84,
+        "duration": 0.2
+      },
+      {
+        "start": 111.18,
+        "end": 111.64,
+        "duration": 0.46
+      },
+      {
+        "start": 112.27,
+        "end": 112.6,
+        "duration": 0.33
+      },
+      {
+        "start": 115.07,
+        "end": 116.01,
+        "duration": 0.94
+      },
+      {
+        "start": 116.16,
+        "end": 116.32,
+        "duration": 0.16
+      }
+    ]
+  },
+  "repetitions": {
+    "total_repetitions": 3,
+    "segments": [
+      {
+        "start": 0.175,
+        "end": 87.5,
+        "duration": 87.325,
+        "repeat_count": 499,
+        "level": "word",
+        "similarity": 0.9798
+      },
+      {
+        "start": 87.5,
+        "end": 93.275,
+        "duration": 5.775,
+        "repeat_count": 33,
+        "level": "word",
+        "similarity": 0.9778
+      },
+      {
+        "start": 93.275,
+        "end": 120.225,
+        "duration": 26.95,
+        "repeat_count": 154,
+        "level": "word",
+        "similarity": 0.9817
+      }
+    ]
+  },
+  "processing_time_sec": 11.282
+}
