@@ -6,26 +6,6 @@ A Python pipeline that analyses a speech audio file and detects:
 
 ---
 
-## Project Structure
-
-```
-speech_analysis/
-├── analyzer.py              # Main entry point / CLI
-├── generate_test_audio.py   # Synthetic test audio generator
-├── requirements.txt
-├── src/
-│   ├── preprocessor.py      # Load, resample, normalise, denoise
-│   ├── feature_extractor.py # RMS energy, MFCCs, Mel spectrogram
-│   ├── pause_detector.py    # Silence / pause detection
-│   ├── repetition_detector.py # Stutter / repetition detection
-│   └── visualizer.py        # Analysis plot generator
-├── tests/
-│   └── test_pipeline.py     # 22 unit + integration tests
-├── audio_samples/           # Test WAV files
-└── outputs/                 # JSON results + PNG plots (auto-created)
-```
-
----
 
 ## Quick Start
 
